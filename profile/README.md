@@ -10,7 +10,7 @@
 
 | | |
 |---|---|
-| **[tincomply](https://github.com/TINComply/tincomply)** | Official client libraries for Python, JavaScript and .NET, a command-line tool, and examples in ten languages |
+| **[tincomply](https://github.com/TINComply/tincomply)** | Official client libraries for Python, JavaScript, .NET, Java, Go and PHP, a command-line tool, and examples in ten languages |
 | **[API reference](https://www.tincomply.com/help-center/api)** | Every endpoint and field, with samples |
 | **[OpenAPI description](https://www.tincomply.com/help-center/api/openapi.json)** | For Postman, code generators and AI tools |
 | **[Service status](https://www.tincomply.com/status)** | Live status of each validation source |
@@ -21,6 +21,14 @@
 pip install tincomply          # Python
 npm install tincomply          # JavaScript and TypeScript
 dotnet add package TinComply   # .NET
+go get github.com/TINComply/tincomply/go   # Go
+composer require tincomply/tincomply       # PHP
+```
+
+Java (Maven Central): `com.tincomply:tincomply:0.1.1`
+
+```sh
+tincomply tin-match --tin 13-0871985 --name "International Business Machines Corp"   # command line
 ```
 
 ```python
