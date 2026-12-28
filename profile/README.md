@@ -41,6 +41,29 @@ response = client.tin_match("13-0871985", "International Business Machines Corp"
 print(response["irsTinNameMatchingResult"]["message"])
 ```
 
+### What teams use it for
+
+| Task | Checks used | Who runs it |
+|---|---|---|
+| **Vendor and supplier onboarding** | TIN verification against the IRS, OFAC and sanctions screening, USPS address validation, in one call | [Accounts payable](https://www.tincomply.com/industries/accounts-payable-vendor-management) and [procurement](https://www.tincomply.com/industries/procurement-vendor-management) |
+| **W-9 validation and 1099 filing** | IRS TIN and name matching before you file, to prevent B-notices (CP2100), penalties and backup withholding | [Tax compliance](https://www.tincomply.com/industries/tax-compliance) and [payroll](https://www.tincomply.com/industries/payroll-hr) |
+| **KYB at account opening** | EIN verification, company details, sanctions and watchlist screening, GIIN and LEI validation | [Banks and lenders](https://www.tincomply.com/industries/banking-financial-services), [fintech and crypto](https://www.tincomply.com/industries/crypto-fintech) |
+| **Contractor and seller signup** | TIN matching at signup for 1099-NEC and 1099-K payees | [Gig platforms and marketplaces](https://www.tincomply.com/industries/gig-economy-1099-workforce) |
+| **Provider verification** | NPI registry lookup, Medicare enrollment and opt-out status | [Healthcare](https://www.tincomply.com/industries/healthcare-medical-services) |
+| **Carrier vetting** | FMCSA operating authority, insurance and safety by USDOT number | [Logistics and freight](https://www.tincomply.com/industries/logistics-supply-chain) |
+
+Every check is recorded in your account's request history, which gives you the audit trail for each decision. See [all industries](https://www.tincomply.com/industries).
+
+### AI assistants
+
+TIN Comply also runs an MCP server, so Claude, ChatGPT, Cursor and other AI assistants can run the same checks when you ask in plain language, for example "run a TIN match on this W-9 and screen the vendor against sanctions".
+
+- **Connect:** add a custom connector in your assistant and paste `https://www.tincomply.com/mcp`. There is nothing to install and no API key to paste.
+- **Authorization:** OAuth 2.1 with PKCE. You sign in on a TIN Comply page, approve what the assistant may do, and can revoke the connection at any time.
+- **Records:** calls use your account's checks and appear in the same request history as API calls.
+
+Details: [Connect AI assistants to TIN Comply](https://www.tincomply.com/product/ai-connections).
+
 ### Get an API key
 
 [Create an account](https://www.tincomply.com/signup), then add a key in the portal under **Admin > API Key Management**. A trial account includes free checks.
