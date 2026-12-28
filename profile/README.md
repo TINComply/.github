@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.tincomply.com/"><img src="https://raw.githubusercontent.com/TINComply/.github/main/profile/header.svg" alt="TIN Comply developer resources" width="100%"></a>
+  <a href="https://www.tincomply.com/"><img src="https://github.com/TINComply/.github/raw/main/profile/header.svg" alt="TIN Comply developer resources" width="100%"></a>
 </p>
 
 ## TIN Comply for developers
