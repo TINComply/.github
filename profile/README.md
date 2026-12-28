@@ -10,26 +10,27 @@
 
 | | |
 |---|---|
-| **[tincomply](https://github.com/TINComply/tincomply)** | Official client libraries for Python, JavaScript, .NET, Java, Go and PHP, a command-line tool, and examples in ten languages |
+| **[tincomply](https://github.com/TINComply/tincomply)** | Start here: overview, examples in ten languages, recipes and the OpenAPI description |
 | **[API reference](https://www.tincomply.com/help-center/api)** | Every endpoint and field, with samples |
 | **[Postman workspace](https://www.postman.com/tincomply-api/tin-comply-api/overview)** | Every request ready to send; fork it and add your key |
 | **[OpenAPI description](https://www.tincomply.com/help-center/api/openapi.json)** | For code generators and AI tools |
 | **[Service status](https://www.tincomply.com/status)** | Live status of each validation source |
 
-### Install
+### Libraries
+
+| Language | Repository | Install |
+|---|---|---|
+| Python | **[tincomply-python](https://github.com/TINComply/tincomply-python)** | `pip install tincomply` |
+| JavaScript and TypeScript | **[tincomply-node](https://github.com/TINComply/tincomply-node)** | `npm install tincomply` |
+| .NET | **[tincomply-dotnet](https://github.com/TINComply/tincomply-dotnet)** | `dotnet add package TinComply` |
+| Java | **[tincomply-java](https://github.com/TINComply/tincomply-java)** | `com.tincomply:tincomply` on Maven Central |
+| Go | **[tincomply-go](https://github.com/TINComply/tincomply-go)** | `go get github.com/TINComply/tincomply-go` |
+| PHP | **[tincomply-php](https://github.com/TINComply/tincomply-php)** | `composer require tincomply/tincomply` |
+
+### Quick start
 
 ```sh
-pip install tincomply          # Python
-npm install tincomply          # JavaScript and TypeScript
-dotnet add package TinComply   # .NET
-go get github.com/TINComply/tincomply/go   # Go
-composer require tincomply/tincomply       # PHP
-```
-
-Java (Maven Central): `com.tincomply:tincomply:0.1.1`
-
-```sh
-tincomply tin-match --tin 13-0871985 --name "International Business Machines Corp"   # command line
+pip install tincomply
 ```
 
 ```python
