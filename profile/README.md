@@ -10,7 +10,7 @@
 
 | | |
 |---|---|
-| **[tincomply](https://github.com/TINComply/tincomply)** | Official client libraries for Python, JavaScript and .NET, a command-line tool, and examples in nine languages |
+| **[tincomply](https://github.com/TINComply/tincomply)** | Official client libraries for Python, JavaScript and .NET, a command-line tool, and examples in ten languages |
 | **[API reference](https://www.tincomply.com/help-center/api)** | Every endpoint and field, with samples |
 | **[OpenAPI description](https://www.tincomply.com/help-center/api/openapi.json)** | For Postman, code generators and AI tools |
 | **[Service status](https://www.tincomply.com/status)** | Live status of each validation source |
