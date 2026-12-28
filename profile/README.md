@@ -12,7 +12,8 @@
 |---|---|
 | **[tincomply](https://github.com/TINComply/tincomply)** | Official client libraries for Python, JavaScript, .NET, Java, Go and PHP, a command-line tool, and examples in ten languages |
 | **[API reference](https://www.tincomply.com/help-center/api)** | Every endpoint and field, with samples |
-| **[OpenAPI description](https://www.tincomply.com/help-center/api/openapi.json)** | For Postman, code generators and AI tools |
+| **[Postman workspace](https://www.postman.com/tincomply-api/tin-comply-api/overview)** | Every request ready to send; fork it and add your key |
+| **[OpenAPI description](https://www.tincomply.com/help-center/api/openapi.json)** | For code generators and AI tools |
 | **[Service status](https://www.tincomply.com/status)** | Live status of each validation source |
 
 ### Install
