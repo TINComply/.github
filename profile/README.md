@@ -9,7 +9,7 @@
 ### Start here
 
 <table>
-  <tr><td><a href="https://github.com/TINComply/tincomply"><b>tincomply</b></a></td><td>Start here: overview, examples in ten languages, recipes and the OpenAPI description</td></tr>
+  <tr><td><a href="https://github.com/TINComply/tincomply-api-examples"><b>tincomply-api-examples</b></a></td><td>Start here: overview, examples in ten languages, recipes and the OpenAPI description</td></tr>
   <tr><td><a href="https://www.tincomply.com/help-center/api"><b>API reference</b></a></td><td>Every endpoint and field, with samples</td></tr>
   <tr><td><a href="https://www.postman.com/tincomply-api/tin-comply-api/overview"><b>Postman workspace</b></a></td><td>Every request ready to send; fork it and add your key</td></tr>
   <tr><td><a href="https://www.tincomply.com/help-center/api/openapi.json"><b>OpenAPI description</b></a></td><td>For code generators and AI tools</td></tr>
